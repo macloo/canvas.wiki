@@ -9,3 +9,5 @@ Welcome to the canvas wiki!
 [.setTimeout (JavaScript)](https://developer.mozilla.org/en-US/docs/DOM/window.setTimeout)
 
 [Google Web fonts](http://www.google.com/fonts)
+
+[excanvas.js](https://code.google.com/p/explorercanvas/) is a JavaScript library that makes (some) canvas applications work in Internet Explorer < v.9.
