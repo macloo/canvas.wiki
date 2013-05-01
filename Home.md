@@ -1,1 +1,9 @@
 Welcome to the canvas wiki!
+
+[Mozilla Canvas Tutorial](https://developer.mozilla.org/en-US/docs/HTML/Canvas/Tutorial) -- best
+
+[Dive into HTML5 - Canvas ](http://diveintohtml5.info/canvas.html)
+
+[.setTimeout (JavaScript)](https://developer.mozilla.org/en-US/docs/DOM/window.setTimeout)
+
+[Google Web fonts](http://www.google.com/fonts)
