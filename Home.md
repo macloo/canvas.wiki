@@ -1,5 +1,7 @@
 Welcome to the canvas wiki!
 
+## Resources for HTML5 canvas
+
 [Mozilla Canvas Tutorial](https://developer.mozilla.org/en-US/docs/HTML/Canvas/Tutorial) -- best
 
 [Dive into HTML5 - Canvas ](http://diveintohtml5.info/canvas.html)
