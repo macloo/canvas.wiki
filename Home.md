@@ -10,4 +10,4 @@ Welcome to the canvas wiki!
 
 [Google Web fonts](http://www.google.com/fonts)
 
-[excanvas.js](https://code.google.com/p/explorercanvas/) is a JavaScript library that makes (some) canvas applications work in Internet Explorer < v.9.
+[excanvas.js](https://code.google.com/p/explorercanvas/) is a JavaScript library that makes (some) canvas applications work in Internet Explorer < v.9. See [What about IE?](http://diveintohtml5.info/canvas.html#ie) for details.
