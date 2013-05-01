@@ -4,6 +4,5 @@ To save the current state of the canvas:
 
 To restore the current state of the canvas:
 
-ctx.restore()
-
+<code>ctx.restore()</code>
 
