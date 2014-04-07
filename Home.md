@@ -8,7 +8,10 @@ Welcome to the canvas wiki!
 
 [.setTimeout (JavaScript)](https://developer.mozilla.org/en-US/docs/DOM/window.setTimeout)
 
-[JavaScript timers](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Timers)
+[JavaScript timers](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Timers): 
++ setTimeout()
++ setInterval()
++ requestAnimationFrame()
 
 [Google Web fonts](http://www.google.com/fonts)
 
