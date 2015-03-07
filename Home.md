@@ -23,7 +23,7 @@ The [No Tears Guide to HTML5 Games](http://www.html5rocks.com/en/tutorials/canva
 
 [Google Web fonts](http://www.google.com/fonts)
 
-[HTML5 Canvas Game Boilerplate] - free JavaScript + canvas game "boilerplate" with lots of examples (Mario, Pacman, Breakout) included
+[HTML5 Canvas Game Boilerplate](https://github.com/IceCreamYou/HTML5-Canvas-Game-Boilerplate) - free JavaScript + canvas game "boilerplate" with lots of examples (Mario, Pacman, Breakout) included
 
 [PlayCanvas WebGL Game Engine](https://github.com/playcanvas/engine) - create 3D games
 
