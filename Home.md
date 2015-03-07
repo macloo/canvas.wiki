@@ -6,6 +6,8 @@ Welcome to the canvas wiki!
 
 The [No Tears Guide to HTML5 Games](http://www.html5rocks.com/en/tutorials/canvas/notearsgame/) is really a step-by-step tutorial for a simple shooting game
 
+[Making Sprite-based Games with Canvas](http://jlongster.com/Making-Sprite-based-Games-with-Canvas) also a step-by-step tutorial for a shooting game 
+
 [jCanvas](http://calebevans.me/projects/jcanvas/): "A jQuery plugin that makes the HTML5 canvas easy to work with."
 
 [Dive into HTML5 - Canvas ](http://diveintohtml5.info/canvas.html)
