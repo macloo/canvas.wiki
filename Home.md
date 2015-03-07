@@ -29,6 +29,8 @@ The [No Tears Guide to HTML5 Games](http://www.html5rocks.com/en/tutorials/canva
 
 [PlayCanvas WebGL Game Engine](https://github.com/playcanvas/engine) - create 3D games
 
+More [HTML5 game engines](https://html5gameengine.com/) - a big list, up-to-date as of February 2015
+
 **Not** canvas: [GSAP](http://greensock.com/gsap) "is a suite of tools for scripted animation." Uses JavaScript. Does not use jQuery. Free.
 
 [excanvas.js](https://code.google.com/p/explorercanvas/) is a JavaScript library that makes (some) canvas applications work in Internet Explorer < v.9. See [What about IE?](http://diveintohtml5.info/canvas.html#ie) for details.
