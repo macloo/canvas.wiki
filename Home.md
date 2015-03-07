@@ -23,4 +23,6 @@ The [No Tears Guide to HTML5 Games](http://www.html5rocks.com/en/tutorials/canva
 
 [Google Web fonts](http://www.google.com/fonts)
 
+**Not** canvas: [GSAP](http://greensock.com/gsap) "is a suite of tools for scripted animation." Uses JavaScript. Does not use jQuery. Free.
+
 [excanvas.js](https://code.google.com/p/explorercanvas/) is a JavaScript library that makes (some) canvas applications work in Internet Explorer < v.9. See [What about IE?](http://diveintohtml5.info/canvas.html#ie) for details.
