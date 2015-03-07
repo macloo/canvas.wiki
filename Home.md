@@ -23,6 +23,8 @@ The [No Tears Guide to HTML5 Games](http://www.html5rocks.com/en/tutorials/canva
 
 [Google Web fonts](http://www.google.com/fonts)
 
+[HTML5 Canvas Game Boilerplate] - free JavaScript + canvas game "boilerplate" with lots of examples (Mario, Pacman, Breakout) included
+
 [PlayCanvas WebGL Game Engine](https://github.com/playcanvas/engine) - create 3D games
 
 **Not** canvas: [GSAP](http://greensock.com/gsap) "is a suite of tools for scripted animation." Uses JavaScript. Does not use jQuery. Free.
