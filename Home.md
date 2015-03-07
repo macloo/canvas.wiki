@@ -2,7 +2,7 @@ Welcome to the canvas wiki!
 
 ## Resources for HTML5 canvas
 
-[Mozilla Canvas Tutorial](https://developer.mozilla.org/en-US/docs/HTML/Canvas/Tutorial) -- best
+[Mozilla Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) -- best
 
 The [No Tears Guide to HTML5 Games](http://www.html5rocks.com/en/tutorials/canvas/notearsgame/) is really a step-by-step tutorial for a simple shooting game
 
