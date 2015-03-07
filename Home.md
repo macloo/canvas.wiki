@@ -14,6 +14,8 @@ The [No Tears Guide to HTML5 Games](http://www.html5rocks.com/en/tutorials/canva
 
 [Dive into HTML5 - Canvas ](http://diveintohtml5.info/canvas.html)
 
+[HTML5 Canvas Tutorials](http://www.html5canvastutorials.com/tutorials/html5-canvas-element/) - nice resource for looking up one thing at a time - interactive window side-by-side with code
+
 [.setTimeout (JavaScript)](https://developer.mozilla.org/en-US/docs/DOM/window.setTimeout)
 
 [JavaScript timers](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Timers): 
