@@ -8,6 +8,8 @@ The [No Tears Guide to HTML5 Games](http://www.html5rocks.com/en/tutorials/canva
 
 [Making Sprite-based Games with Canvas](http://jlongster.com/Making-Sprite-based-Games-with-Canvas) also a step-by-step tutorial for a shooting game 
 
+[EaselJS](http://www.createjs.com/EaselJS) "provides straightforward solutions for working with rich graphics and interactivity with HTML5 Canvas."
+
 [jCanvas](http://calebevans.me/projects/jcanvas/): "A jQuery plugin that makes the HTML5 canvas easy to work with."
 
 [Dive into HTML5 - Canvas ](http://diveintohtml5.info/canvas.html)
